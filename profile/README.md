@@ -24,4 +24,4 @@ The Old Books is the reading series and Logos Demos is its publishing imprint. L
 - [greece](https://github.com/the-old-books/greece) — Reading editions of the Iliad and Odyssey with polytonic Greek and English.
 - [india](https://github.com/the-old-books/india) — Reading editions of the Bhagavad Gita, Mahabharata, and Ramayana.
 - [rome](https://github.com/the-old-books/rome) — A reading edition of the Aeneid with Latin and English.
-- [the-old-books.github.io](https://github.com/the-old-books/the-old-books.github.io) — Source for the [organization website](https://the-old-books.github.io/).
+- [old-world-books.org](https://old-world-books.org/) · [Website source](https://github.com/thedynamiclinker/old-world-books.org) · [GitHub Pages repository](https://github.com/the-old-books/the-old-books.github.io)
