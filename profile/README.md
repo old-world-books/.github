@@ -17,5 +17,4 @@ The books we inherited, in new editions. Follow a passage back to its source. Ta
 - [gilgamesh](https://github.com/old-world-books/gilgamesh)
 - [greece](https://github.com/old-world-books/greece)
 - [india](https://github.com/old-world-books/india)
-- [old-world-books.github.io](https://github.com/old-world-books/old-world-books.github.io)
 - [rome](https://github.com/old-world-books/rome)
